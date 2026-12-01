@@ -1,11 +1,11 @@
 """Build js/data.js, the data file the website loads.
 
-Inputs (both live in the repository's data/ folder):
-  - data/EDGAR_2025_GHG_booklet_2025.xlsx   EDGAR emissions workbook
-  - data/countries-atlas.json               world map outlines (world-atlas 2.0.2)
+Inputs (both can be found in the repository's data/ folder):
+  - data/EDGAR_2025_GHG_booklet_2025.xlsx (world emissions data)
+  - data/countries-atlas.json (world map outlines data for the visual)
 
 Output:
-  - js/data.js                              defines `const DATA = {...};`
+  - js/data.js
 
 Run from anywhere:  python3 scripts/build_data.py
 """
