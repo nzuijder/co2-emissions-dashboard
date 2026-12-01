@@ -29,7 +29,7 @@ Data_vis/
 
 ## How to rebuild `data.js`
  
-`scripts/build_data.py` reads the workbook and the world atlas topology and writes `data.json`.
+For reproduction purposes: `scripts/build_data.py` reads the workbook and the world atlas topology and writes `data.json`.
  
 ```bash
 pip install pandas openpyxl pycountry
